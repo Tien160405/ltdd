@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "618436853057",
+    "firebase_url": "https://baigiuaki-67bef-default-rtdb.firebaseio.com",
+    "project_id": "baigiuaki-67bef",
+    "storage_bucket": "baigiuaki-67bef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618436853057:android:30c6bd3758d1f2ad58f5c0",
+        "android_client_info": {
+          "package_name": "com.example.giuaki"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF-dq5DbUg3fK1XcINAvfnUmD_T80SOGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

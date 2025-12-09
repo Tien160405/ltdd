@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "985512860711",
+    "firebase_url": "https://themsuaxoa-bcf34-default-rtdb.firebaseio.com",
+    "project_id": "themsuaxoa-bcf34",
+    "storage_bucket": "themsuaxoa-bcf34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985512860711:android:63beb942c513d95d280202",
+        "android_client_info": {
+          "package_name": "com.example.firebaseproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlK0GaAUj_UAmiwRdmJXj2ev_NZsH-Hoo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

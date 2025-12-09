@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "309474633602",
+    "firebase_url": "https://doan-159fe-default-rtdb.firebaseio.com",
+    "project_id": "doan-159fe",
+    "storage_bucket": "doan-159fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309474633602:android:01e49afe1d08228085519b",
+        "android_client_info": {
+          "package_name": "com.example.doan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ6AEd2FgcsPlwpF1XPx84FxxBSaDU0J0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

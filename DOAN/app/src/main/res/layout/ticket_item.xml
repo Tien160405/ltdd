@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/ticketTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tên vé"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/ticketDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ngày đặt vé" />
+    <TextView
+        android:id="@+id/ticketghe"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ghế" />
+    <TextView
+        android:id="@+id/ticketrap"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rạp" />
+    <TextView
+        android:id="@+id/ticketlich"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lịch chiếu" />
+</LinearLayout>
